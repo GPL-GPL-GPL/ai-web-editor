@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+*.log
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Settings (keys live here — never commit)
+config.json
